@@ -1,10 +1,18 @@
 ```
 <dnsi>
 	/* Main parameters */
-	<target value="[exe|winexe|memory|run]" />	// compilation mode
-	<autorun value="true" />			// optional autorun (default is false)
-	<entrypoint value="MyClass" />			// entry point of the program
-	<output value="MyProgram.exe" />		// if needed, the output filename
+
+	// compilation mode
+	<target value="[exe|winexe|memory|run]" />
+
+	// optional autorun (default is false)
+	<autorun value="true" />
+
+	// optional entry point of the program (can be auto detected)
+	<entrypoint value="myApp.Program" />
+
+	// if needed, the output filename		
+	<output value="myApp.exe" />
 	<args value="[args]" />
 
 	/* Install options */
@@ -17,7 +25,7 @@
 
 	/* Local source code files */
 	<link src="Program.cs" />
-	<link src="Main.Designer.cs" />
+	<link src="./Main.Designer.cs" />
 	<link src="Main.cs" />
 
 	/* Remote source code files */
